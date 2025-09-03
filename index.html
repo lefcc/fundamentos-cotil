@@ -1,0 +1,30 @@
+#include <stdio.h>
+
+#define TAM 10  // Definindo o tamanho do vetor
+
+int main() {
+    int vetor[TAM];
+    int i, maior;
+
+    // Entrada de dados
+    printf("Digite %d valores:\n", TAM);
+    for (i = 0; i < TAM; i++) {
+        printf("Valor %d: ", i + 1);
+        scanf("%d", &vetor[i]);
+    }
+
+    // Inicializa o maior com o primeiro elemento
+    maior = vetor[0];
+
+    // Procura pelo maior valor
+    for (i = 1; i < TAM; i++) {
+        if (vetor[i] > maior) {
+            maior = vetor[i];
+        }
+    }
+
+    // Exibe o maior valor
+    printf("\nO maior valor digitado foi: %d\n", maior);
+
+    return 0;
+}
